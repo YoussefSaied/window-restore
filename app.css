@@ -1,0 +1,34 @@
+.sessions-sidebar {
+    background-color: alpha(@window_fg_color, 0.035);
+}
+
+.session-nav-item {
+    padding: 7px 8px;
+}
+
+.sidebar-heading {
+    padding: 15px 10px 4px;
+    font-weight: 700;
+    font-size: 0.91em;
+}
+
+.sidebar-empty {
+    padding: 5px 10px 8px;
+}
+
+.restore-actions {
+    padding: 11px 16px;
+}
+
+.resource-average {
+    font-size: 0.86em;
+}
+
+.resource-app-group .expander-row-arrow {
+    min-width: 34px;
+    margin: 0;
+}
+
+.force-quit {
+    color: @destructive_color;
+}

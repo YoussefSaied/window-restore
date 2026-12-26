@@ -1,0 +1,41 @@
+.window-restore-heading {
+    font-weight: bold;
+}
+
+.window-restore-scroll {
+    max-height: 320px;
+    width: 380px;
+}
+
+.window-restore-list {
+    padding: 0 12px;
+}
+
+.window-restore-checkbox {
+    padding: 7px 10px;
+    border-radius: 6px;
+    text-align: left;
+}
+
+.window-restore-checkbox:hover,
+.window-restore-checkbox:focus {
+    background-color: rgba(128, 128, 128, 0.20);
+}
+
+.window-restore-checkbox:insensitive {
+    opacity: 0.55;
+}
+
+.window-restore-expand {
+    padding: 0 7px;
+    border-radius: 6px;
+}
+
+.window-restore-expand:hover,
+.window-restore-expand:focus {
+    background-color: rgba(128, 128, 128, 0.20);
+}
+
+.window-restore-children {
+    padding-left: 28px;
+}

@@ -1,0 +1,7 @@
+{
+  "uuid": "window-restore@local",
+  "name": "Window Restore",
+  "description": "Pick which windows to reopen from your previous login and restore their layout.",
+  "shell-version": ["42"],
+  "version": 6
+}

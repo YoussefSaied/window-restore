@@ -1,0 +1,14 @@
+{
+  "name": "window-restore",
+  "displayName": "Window Restore",
+  "description": "Record open project and editor tabs for the local GNOME Window Restore app.",
+  "publisher": "local-desktop",
+  "version": "1.0.0",
+  "engines": { "vscode": "^1.90.0" },
+  "categories": ["Other"],
+  "main": "./extension.js",
+  "extensionKind": ["ui"],
+  "activationEvents": ["onStartupFinished"],
+  "capabilities": { "untrustedWorkspaces": { "supported": true } },
+  "license": "GPL-3.0-only"
+}
